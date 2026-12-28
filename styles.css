@@ -401,12 +401,28 @@ h2 {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  background-size: cover;
+  background-position: center;
 }
 
-.tone-slate { background: linear-gradient(165deg, #27303a 0%, #121519 100%); }
-.tone-sand { background: linear-gradient(165deg, #4b3e33 0%, #1a1714 100%); }
+.reel-thumb::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(8, 8, 8, 0.25) 0%, rgba(8, 8, 8, 0.15) 45%, rgba(8, 8, 8, 0.88) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.reel-thumb > * {
+  position: relative;
+  z-index: 1;
+}
+
+.tone-slate { background-image: url('images/geopolitics.jpg'); background-color: #121519; }
+.tone-sand { background-image: url('images/space.jpg'); background-color: #1a1714; }
 .tone-charcoal { background: linear-gradient(165deg, #2b2c30 0%, #111214 100%); }
-.tone-clay { background: linear-gradient(165deg, #4a3228 0%, #181311 100%); }
+.tone-clay { background-image: url('images/news_reviews.jpg'); background-color: #181311; }
 
 .reel-tag {
   align-self: flex-start;
