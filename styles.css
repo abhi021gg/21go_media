@@ -274,7 +274,10 @@ h2 {
 }
 
 .frame-front {
-  background: linear-gradient(160deg, #23262c 0%, #141619 100%);
+  background:
+    linear-gradient(180deg, rgba(8, 8, 8, 0.35) 0%, rgba(8, 8, 8, 0.25) 45%, rgba(8, 8, 8, 0.88) 100%),
+    url('images/yt_D7hpH4q2bSs.jpg') center/cover no-repeat,
+    #141619;
   transform: rotate(-3deg) translate(-10px, 0);
   padding: 20px;
   display: flex;
